@@ -2,28 +2,28 @@
 | Code | Name | Dev | Prod |
 |---|---|---|---|
 |[MA-DBP-028](https://docs.uipath.com/activities/lang-en/docs/ma-dbp-028)|Empty Use Outlook Account Activity|x|x|
-|[OS-BPR-001](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-001)|Not Allowed Variable Name|x|x|
-|[OS-BPR-002](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-002)|Not Allowed Argument Name|x|x|
-|[OS-BPR-004](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-004)|Not Allowed Main Sequence Name|x|x|
-|[OS-BPR-005](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-005)|Try Catch Exception Message Log Not Exists|x|x|
-|[OS-BPR-006](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-006)|No Reference In Add Queue Item|x|x|
-|[OS-BPR-007](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-007)|Ugly Selector|x|x|
-|[OS-BPR-008](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-008)|Argument With Default Name|x|x|
-|[OS-BPR-009](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-009)|Enabled AlterIfDisabled Option|x|x|
-|[OS-BPR-010](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-010)|Empty Workflow Argument|x|x|
-|[OS-BPR-011](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-011)|Hardcoded Dates|x|x|
-|[OS-BPR-012](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-012)|Hardcoded Paths|x|x|
-|[OS-BPR-013](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-013)|Hardcoded Emails|x|x|
-|[OS-BPR-014](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-014)|Comment Out Activity||x|
-|[OS-BPR-015](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-015)|Display Name Duplication|x||
-|[OS-BPR-016](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-016)|List Of Exceptions||x|
-|[OS-BPR-017](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-017)|Project Name And Description||x|
-|[OS-BPR-018](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-018)|Workflow Annotation|x|x|
-|[OS-BPR-019](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-019)|List Of Credentials Usage||x|
-|[OS-BPR-020](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-020)|Config Enrichment||x|
-|[OS-BPR-021](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-021)|Init Raise Alert||x|
-|[OS-BPR-022](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-022)|Try Catch In Set Transaction Status||x|
-|[OS-BPR-023](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-023)|CloseAllApplication In Init||x|
+|[OS-BPR-001](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-001)|Not Allowed Variable Name|x|x|
+|[OS-BPR-002](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-002)|Not Allowed Argument Name|x|x|
+|[OS-BPR-004](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-004)|Not Allowed Main Sequence Name|x|x|
+|[OS-BPR-005](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-005)|Try Catch Exception Message Log Not Exists|x|x|
+|[OS-BPR-006](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-006)|No Reference In Add Queue Item|x|x|
+|[OS-BPR-007](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-007)|Ugly Selector|x|x|
+|[OS-BPR-008](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-008)|Argument With Default Name|x|x|
+|[OS-BPR-009](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-009)|Enabled AlterIfDisabled Option|x|x|
+|[OS-BPR-010](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-010)|Empty Workflow Argument|x|x|
+|[OS-BPR-011](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-011)|Hardcoded Dates|x|x|
+|[OS-BPR-012](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-012)|Hardcoded Paths|x|x|
+|[OS-BPR-013](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-013)|Hardcoded Emails|x|x|
+|[OS-BPR-014](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-014)|Comment Out Activity||x|
+|[OS-BPR-015](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-015)|Display Name Duplication|x||
+|[OS-BPR-016](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-016)|List Of Exceptions||x|
+|[OS-BPR-017](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-017)|Project Name And Description||x|
+|[OS-BPR-018](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-018)|Workflow Annotation|x|x|
+|[OS-BPR-019](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-019)|List Of Credentials Usage||x|
+|[OS-BPR-020](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-020)|Config Enrichment||x|
+|[OS-BPR-021](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-021)|Init Raise Alert||x|
+|[OS-BPR-022](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-022)|Try Catch In Set Transaction Status||x|
+|[OS-BPR-023](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-023)|CloseAllApplication In Init||x|
 |[ST-ANA-003](https://docs.uipath.com/studio/v2021.10/docs/st-ana-003)|Project Workflow Count||x|
 |[ST-ANA-005](https://docs.uipath.com/studio/v2021.10/docs/st-ana-005)|Check Project.json Exists|x|x|
 |[ST-ANA-006](https://docs.uipath.com/studio/v2021.10/docs/st-ana-006)|Main Workflow Exists||x|
