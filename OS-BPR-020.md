@@ -10,4 +10,4 @@ Rule checks if Config Enrichment activity has been added.
 ## Recommendation
 After reading Config (InitAllSettings.xaml) use the activity Config Enrichment from OS Activities library.
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR020_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR020_1.jpg)
