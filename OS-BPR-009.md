@@ -11,6 +11,6 @@ Rule checks if UI activities have enabled AlterIfDisabled Option.
 Option should be disabled in any UI interaction activity if is not necessary.
 It may radomly cause errors, especially while long application/web responce.
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR009_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR009_1.jpg)
 
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR009_2.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR009_2.jpg)
