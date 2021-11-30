@@ -11,4 +11,4 @@ Rule checks if KillAllProcesses.xaml has been removed and CloseAllApplications.x
 ## Recommendation
 In Init, instead of all CloseAllApplications.xaml and KillAllProcesses.xaml components, use only one CloseAllApplications.xaml at the very beginning.
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR023_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR023_1.jpg)
