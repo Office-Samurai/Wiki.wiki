@@ -1,0 +1,27 @@
+**Wiki**
+
+* [Rule Set](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki)
+
+**Office Samurai Custom Rules**
+* [OS-BPR-001](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-001)
+* [OS-BPR-002](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-002)
+* [OS-BPR-004](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-004)
+* [OS-BPR-005](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-005)
+* [OS-BPR-006](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-006)
+* [OS-BPR-007](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-007)
+* [OS-BPR-008](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-008)
+* [OS-BPR-009](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-009)
+* [OS-BPR-010](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-010)
+* [OS-BPR-011](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-011)
+* [OS-BPR-012](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-012)
+* [OS-BPR-013](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-013)
+* [OS-BPR-014](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-014)
+* [OS-BPR-015](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-015)
+* [OS-BPR-016](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-016)
+* [OS-BPR-017](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-017)
+* [OS-BPR-018](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-018)
+* [OS-BPR-019](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-019)
+* [OS-BPR-020](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-020)
+* [OS-BPR-021](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-021)
+* [OS-BPR-022](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-022)
+* [OS-BPR-023](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki/OS-BPR-023)
