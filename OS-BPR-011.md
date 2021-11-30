@@ -10,6 +10,6 @@ Rule searches for hardcoded dates in project (variables, arguments, selectors et
 ## Recommendation
 Every date should be dynamic.
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR011_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR011_1.jpg)
 
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR011_2.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR011_2.jpg)
