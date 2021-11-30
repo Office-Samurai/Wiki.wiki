@@ -8,6 +8,6 @@
 This rule helps with tracking the usage of thrown exception within current project.
 
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR016_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR016_1.jpg)
 
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR016_2.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR016_2.jpg)
