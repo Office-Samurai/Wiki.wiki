@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Rule Set](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/wiki)
+* [Rule Set](https://github.com/Office-Samurai/Wiki/wiki)
 
 **Office Samurai Custom Rules**
 * [OS-BPR-001](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-001)
