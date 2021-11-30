@@ -10,6 +10,6 @@ Rule looking for every AddQueueItem activity and check if reference is no empty.
 ## Recommendation
 Always add reference in AddQueueItem activity.
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR006_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR006_1.jpg)
 
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR006_2.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR006_2.jpg)
