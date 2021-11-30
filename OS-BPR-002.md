@@ -27,6 +27,6 @@ Each argument name should start with:
 ## Recommendation
 Fix your naming.
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR002_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR002_1.jpg)
 
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR002_2.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR002_2.jpg)
