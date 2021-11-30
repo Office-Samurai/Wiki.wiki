@@ -12,6 +12,6 @@ In contrast to UiPath official Display Name Duplication rule this one allows to 
 ## Recommendation
 Activity display names be unique in the scope of file.
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR015_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR015_1.jpg)
 
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR015_2.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR015_2.jpg)
