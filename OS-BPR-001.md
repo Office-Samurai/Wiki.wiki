@@ -27,6 +27,6 @@ Each variable name should start with:
 ## Recommendation
 Fix your naming.
 ***
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR001_1.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR001_1.jpg)
 
-![](https://github.com/OfficeSamurai/UiPath-Office-Samurai-Workflow-Analyzer/blob/main/wiki_images/BPR001_2.jpg)
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/BPR001_2.jpg)
