@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Rule Set](https://github.com/Office-Samurai/Wiki/wiki)
+* [Rule Set](https://github.com/Office-Samurai/Wiki/wiki/Rule-Set)
 
 **Office Samurai Custom Rules**
 * [OS-BPR-001](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-001)
