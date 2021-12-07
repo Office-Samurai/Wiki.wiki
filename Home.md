@@ -1,4 +1,12 @@
+# How to configure set of rules
+1. Copy folder 'OS developers - General\OS Rules' to the virtual machine
+2. Run RuleSetInstall.exe
+3. Type which set of rules you want to configure (currently there are only 'dev' and 'prod' options) and press enter
+4. Restart UiPath Studio
 
+![](https://github.com/Office-Samurai/Wiki/blob/main/Images/install_1.jpg)
+
+# Configured rule set
 | Code | Name | Level | Dev | Prod |
 |---|---|---|---|---|
 |[MA-DBP-028](https://docs.uipath.com/activities/lang-en/docs/ma-dbp-028)|Empty Use Outlook Account Activity|Error|x|x|
