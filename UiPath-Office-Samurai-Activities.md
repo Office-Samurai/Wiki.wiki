@@ -1,5 +1,5 @@
 * Close and Kill
-* BusinessDayCalculator
+* Business Day Calculator
 * Clean Old Files
 * Config Enrichment
 * Excel - Show All Data (VBA)
