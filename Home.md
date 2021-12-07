@@ -1,1 +1,1 @@
-# [Workflow Analyzer rule set]()
+# [Workflow Analyzer rule set](https://github.com/Office-Samurai/Wiki/wiki/Rule-Set)
