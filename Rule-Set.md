@@ -1,3 +1,4 @@
+![GitHub Light](https://github.com/github-light.png#gh-dark-mode-only)
 # How to configure set of rules
 1. Copy folder 'OS developers - General\OS Rules' to the virtual machine
 2. Run RuleSetInstall.exe
