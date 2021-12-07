@@ -1,5 +1,6 @@
 **Wiki**
 
+* [Home](https://github.com/Office-Samurai/Wiki/wiki)
 * [Rule Set](https://github.com/Office-Samurai/Wiki/wiki/Rule-Set)
 
 **Office Samurai Custom Rules**
