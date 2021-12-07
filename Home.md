@@ -4,4 +4,4 @@
 ***
 # [.NET Office Samurai Activities](https://github.com/Office-Samurai/Wiki/wiki/NET-Office-Samurai-Activities)
 ***
-Training app???
+Training app z zadaniem???
