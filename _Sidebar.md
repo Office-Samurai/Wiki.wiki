@@ -3,7 +3,7 @@
 * [Home](https://github.com/Office-Samurai/Wiki/wiki)
 * [Rule Set](https://github.com/Office-Samurai/Wiki/wiki/Rule-Set)
 * [Uipath Office Samurai Activities](https://github.com/Office-Samurai/Wiki/wiki/UiPath-Office-Samurai-Activities)
-* [.NET Office Samurai Packages](https://github.com/Office-Samurai/Wiki/wiki/.NET-Office-Samurai-Packages)
+* [.NET Office Samurai Packages](https://github.com/Office-Samurai/Wiki/wiki/.NET-Office-Samurai-Activities)
 
 **Office Samurai Custom Rules**
 * [OS-BPR-001](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-001)
