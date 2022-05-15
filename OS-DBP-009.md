@@ -1,6 +1,6 @@
-# OS-BPR-013 - Hardcoded Emails
+# OS-DBP-009 - Hardcoded Emails
 
-**Rule ID:** OS-BPR-013
+**Rule ID:** OS-DBP-009
 
 **Scope:** Workflow
 
