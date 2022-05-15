@@ -1,6 +1,6 @@
-# OS-BPR-023 - CloseAllApplication In Init
+# OS-REF-005 - CloseAllApplication In Init
 
-**Rule ID:** OS-BPR-023
+**Rule ID:** OS-REF-005
 
 **Scope:** Project
 
