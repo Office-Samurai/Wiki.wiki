@@ -1,6 +1,6 @@
-# OS-BPR-008 - Argument With Default Value
+# OS-DBP-004 - Argument With Default Value
 
-**Rule ID:** OS-BPR-008
+**Rule ID:** OS-DBP-004
 
 **Scope:** Workflow
 
