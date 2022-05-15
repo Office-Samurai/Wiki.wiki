@@ -1,6 +1,6 @@
-# OS-BPR-001 - Not Allowed Argument Name
+# OS-NMG-002 - Not Allowed Argument Name
 
-**Rule ID:** OS-BPR-002
+**Rule ID:** OS-NMG-002
 
 **Scope:** Workflow
 
