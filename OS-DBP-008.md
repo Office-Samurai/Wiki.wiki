@@ -1,6 +1,6 @@
-# OS-BPR-012 - Hardcoded Paths
+# OS-DBP-008 - Hardcoded Paths
 
-**Rule ID:** OS-BPR-012
+**Rule ID:** OS-DBP-008
 
 **Scope:** Workflow
 
