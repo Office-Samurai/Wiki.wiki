@@ -1,6 +1,6 @@
-# OS-BPR-018 - Workflow Annotation
+# OS-DBP-010 - Workflow Annotation
 
-**Rule ID:** OS-BPR-018
+**Rule ID:** OS-DBP-010
 
 **Scope:** Workflow
 
