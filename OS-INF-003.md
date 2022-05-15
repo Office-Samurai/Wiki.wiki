@@ -1,6 +1,6 @@
-# OS-BPR-019 - List Of Credentials Usage
+# OS-INF-003 - List Of Credentials Usage
 
-**Rule ID:** OS-BPR-019
+**Rule ID:** OS-INF-003
 
 **Scope:** Workflow
 
