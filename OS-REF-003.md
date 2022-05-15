@@ -1,6 +1,6 @@
-# OS-BPR-021 - Init Raise Alert
+# OS-REF-003 - Init Raise Alert
 
-**Rule ID:** OS-BPR-021
+**Rule ID:** OS-REF-003
 
 **Scope:** Project
 
