@@ -1,6 +1,6 @@
-# OS-BPR-006 - No Reference In Add Queue Item
+# OS-DBP-002 - No Reference In Add Queue Item
 
-**Rule ID:** OS-BPR-006
+**Rule ID:** OS-DBP-002
 
 **Scope:** Workflow
 
