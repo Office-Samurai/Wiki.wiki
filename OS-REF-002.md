@@ -1,6 +1,6 @@
-# OS-BPR-020 - Config Enrichment
+# OS-REF-002 - Config Enrichment
 
-**Rule ID:** OS-BPR-020
+**Rule ID:** OS-REF-002
 
 **Scope:** Project
 
