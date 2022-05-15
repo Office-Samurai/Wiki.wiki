@@ -1,6 +1,6 @@
-# OS-BPR-009 - Enabled AlterIfDisabled Option
+# OS-DBP-005 - Enabled AlterIfDisabled Option
 
-**Rule ID:** OS-BPR-009
+**Rule ID:** OS-DBP-005
 
 **Scope:** Workflow
 
