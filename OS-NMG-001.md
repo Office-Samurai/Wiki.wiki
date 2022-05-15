@@ -1,6 +1,6 @@
-# OS-BPR-001 - Not Allowed Variable Name
+# OS-NMG-001 - Not Allowed Variable Name
 
-**Rule ID:** OS-BPR-001
+**Rule ID:** OS-NMG-001
 
 **Scope:** Workflow
 
