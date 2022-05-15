@@ -1,6 +1,6 @@
-# OS-BPR-011 - Hardcoded Dates
+# OS-DBP-007 - Hardcoded Dates
 
-**Rule ID:** OS-BPR-011
+**Rule ID:** OS-DBP-007
 
 **Scope:** Workflow
 
