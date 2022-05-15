@@ -1,6 +1,6 @@
-# OS-BPR-014 - Comment Out Activity
+# OS-INF-001 - Comment Out Activity
 
-**Rule ID:** OS-BPR-014
+**Rule ID:** OS-INF-001
 
 **Scope:** Workflow
 
