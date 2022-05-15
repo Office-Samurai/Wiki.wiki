@@ -1,6 +1,6 @@
-# OS-BPR-004 - Not Allowed Main Sequence Name
+# OS-NMG-003 - Not Allowed Main Sequence Name
 
-**Rule ID:** OS-BPR-004
+**Rule ID:** OS-NMG-003
 
 **Scope:** Workflow
 
