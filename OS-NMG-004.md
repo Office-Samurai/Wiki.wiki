@@ -1,6 +1,6 @@
-# OS-BPR-015 - Display Name Duplication
+# OS-NMG-004 - Display Name Duplication
 
-**Rule ID:** OS-BPR-015
+**Rule ID:** OS-NMG-004
 
 **Scope:** Workflow
 
