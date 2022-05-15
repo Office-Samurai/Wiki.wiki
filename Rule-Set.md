@@ -47,7 +47,6 @@
 |[ST-MRD-004](https://docs.uipath.com/studio/v2021.10/docs/st-mrd-004)|Unreachable Activities|Error||x|
 |[ST-MRD-005](https://docs.uipath.com/studio/v2021.10/docs/st-mrd-005)|Redundant Sequences|Error|x|x|
 |[ST-MRD-007](https://docs.uipath.com/studio/v2021.10/docs/st-mrd-007)|Nested If Clauses|Warning|x||
-|[ST-MRD-008](https://docs.uipath.com/studio/v2021.10/docs/st-mrd-008)|Empty Sequence|Error|x|x|
 |[ST-MRD-009](https://docs.uipath.com/studio/v2021.10/docs/st-mrd-009)|Deeply Nested Activities|Warning|x||
 |[ST-NMG-005](https://docs.uipath.com/studio/v2021.10/docs/st-nmg-005)|Variable Overrides Variable|Warning|x|x|
 |[ST-NMG-006](https://docs.uipath.com/studio/v2021.10/docs/st-nmg-006)|Variable Overrides Argument|Error|x|x|
