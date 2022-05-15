@@ -1,6 +1,6 @@
-# OS-BPR-007 - Ugly Selector
+# OS-DBP-003 - Ugly Selector
 
-**Rule ID:** OS-BPR-007
+**Rule ID:** OS-DBP-003
 
 **Scope:** Workflow
 
