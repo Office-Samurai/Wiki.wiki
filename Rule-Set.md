@@ -16,7 +16,7 @@
 |[OS-BPR-005](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-005)|Try Catch Exception Message Log Not Exists|Error|x|x|
 |[OS-BPR-006](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-006)|No Reference In Add Queue Item|Error|x|x|
 |[OS-BPR-007](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-007)|Ugly Selector|Warning|x|x|
-|[OS-BPR-008](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-008)|Argument With Default Name|Warning|x|x|
+|[OS-BPR-008](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-008)|Argument With Default Value|Warning|x|x|
 |[OS-BPR-009](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-009)|Enabled AlterIfDisabled Option|Warning|x|x|
 |[OS-BPR-010](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-010)|Empty Workflow Argument|Warning|x|x|
 |[OS-BPR-011](https://github.com/Office-Samurai/Wiki/wiki/OS-BPR-011)|Hardcoded Dates|Warning|x|x|
