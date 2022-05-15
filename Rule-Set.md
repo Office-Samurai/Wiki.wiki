@@ -7,7 +7,7 @@
 ![](https://github.com/Office-Samurai/Wiki/blob/main/Images/install_1.jpg)
 
 # Configured rule set
-| Code | Name | Level | Dev | Prod |
+| Code | Name | Level | Dev | Arch |
 |---|---|---|---|---|
 |[MA-DBP-028](https://docs.uipath.com/activities/lang-en/docs/ma-dbp-028)|Empty Use Outlook Account Activity|Error|x|x|
 |[OS-NMG-001](https://github.com/Office-Samurai/Wiki/wiki/OS-NMG-001)|Not Allowed Variable Name|Error|x|x|
