@@ -1,6 +1,6 @@
-# OS-BPR-016 - List Of Exceptions
+# OS-INF-002 - List Of Exceptions
 
-**Rule ID:** OS-BPR-016
+**Rule ID:** OS-INF-002
 
 **Scope:** Workflow
 
