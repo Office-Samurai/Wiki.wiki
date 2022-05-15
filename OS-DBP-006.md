@@ -1,6 +1,6 @@
-# OS-BPR-010 - Empty Workflow Argument
+# OS-DBP-006 - Empty Workflow Argument
 
-**Rule ID:** OS-BPR-010
+**Rule ID:** OS-DBP-006
 
 **Scope:** Workflow
 
