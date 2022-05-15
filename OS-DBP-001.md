@@ -1,6 +1,6 @@
-# OS-BPR-005 - Try Catch Exception Message Log Not Exists
+# OS-DBP-001 - Try Catch Exception Message Log Not Exists
 
-**Rule ID:** OS-BPR-005
+**Rule ID:** OS-DBP-001
 
 **Scope:** Workflow
 
