@@ -1,6 +1,6 @@
-# OS-BPR-022 - Try Catch In Set Transaction Status
+# OS-REF-004 - Try Catch In Set Transaction Status
 
-**Rule ID:** OS-BPR-022
+**Rule ID:** OS-REF-004
 
 **Scope:** Project
 
