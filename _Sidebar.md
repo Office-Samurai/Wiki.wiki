@@ -2,6 +2,7 @@
 
 * [Home](https://github.com/Office-Samurai/Wiki/wiki)
 * [Rule Set](https://github.com/Office-Samurai/Wiki/wiki/Rule-Set)
+* [.Net Office Samurai Activities](https://github.com/Office-Samurai/Wiki/wiki/UiPath-Office-Samurai-Activities)
 * [Uipath Office Samurai Activities](https://github.com/Office-Samurai/Wiki/wiki/UiPath-Office-Samurai-Activities)
 * [.NET Office Samurai Packages](https://github.com/Office-Samurai/Wiki/wiki/.NET-Office-Samurai-Packages)
 
