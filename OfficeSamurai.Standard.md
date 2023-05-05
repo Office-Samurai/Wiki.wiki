@@ -79,3 +79,34 @@ After executing the activity, the **htmlBody** variable will contain the generat
 After executing the activity, the **htmlBody** variable will contain the generated HTML table with the specified font size.
 ### Use Case: Sending an Email with an HTML Table
 This activity can be helpful when you need to send an email that includes tabular data in the body. You can use the **ConvertToHTMLBody** activity to generate an HTML table from a DataTable and then use the resulting HTML table as the body of an email message using UiPath's **Send Outlook Mail Message** or **Send SMTP Mail Message** activities.
+
+
+***
+
+
+# CopyColumn
+## Overview
+**CopyColumn** is a custom activity for UiPath that allows you to copy a specific column from one DataTable (**OldDataTable**) to another DataTable (**NewDataTable**). You can also specify if you want to force a merge of the column even if the row count of the two DataTables is different by setting the **ForceMerge** property.
+## Arguments
+### Input
+* **OldDataTable** (InArgument<DataTable>): The DataTable from which the column will be copied. This is a required argument.
+* **NewDataTable** (InArgument<DataTable>): The DataTable to which the column will be added. This is a required argument.
+* **ColumnName** (InArgument<string>): The name of the column to be copied. This is a required argument.
+* **ForceMerge** (bool): If set to **true**, the activity will add additional rows to the **NewDataTable** to match the row count of the **OldDataTable** before copying the column. Default value is **false**.
+### Common
+* **ContinueOnError** (InArgument<bool>): If set to **true**, the execution of the remaining activities will continue even if the current activity fails. The default value is **false**.
+## Usage
+1. Add the **CopyColumn** activity to your UiPath workflow.
+2. Bind the **OldDataTable** property to the DataTable containing the column you want to copy.
+3. Bind the **NewDataTable** property to the DataTable to which you want to add the copied column.
+4. Set the **ColumnName** property to the name of the column you want to copy.
+5. Optionally, set the **ForceMerge** property to **true** if you want to force a merge of the column even if the row count of the two DataTables is different.
+## Examples & Use Cases
+### Example: Copy a Column from One DataTable to Another
+1. Add the **CopyColumn** activity to your workflow.
+2. Bind the **OldDataTable** property to the DataTable containing the column you want to copy, e.g., **oldData**.
+3. Bind the **NewDataTable** property to the DataTable to which you want to add the copied column, e.g., **newData**.
+4. Set the **ColumnName** property to the name of the column you want to copy, e.g., "ColumnNameToCopy".
+After executing the activity, the specified column will be copied from **oldData** to **newData**.
+### Use Case: Combine Data from Multiple DataTables
+If you have multiple DataTables with related data and you want to combine specific columns from each DataTable into a single, consolidated DataTable, you can use the **CopyColumn** activity to copy the required columns from each source DataTable to the consolidated DataTable.
