@@ -46,3 +46,36 @@ After executing the activity, the **convertedColumnIndex** variable will have th
 ### Use Case: Manipulating Spreadsheet Column Indices
 This activity can be helpful when working with spreadsheet applications like Microsoft Excel or Google Sheets. You can use it to convert between column indices in various scenarios, such as selecting a range of cells, sorting columns, or manipulating data.
 
+
+***
+
+# ConvertToHTMLBody 
+## Overview
+**ConvertToHTMLBody** is a custom activity for UiPath that converts a DataTable into an HTML table. The generated HTML table can be used as a body in email messages or for other purposes that require an HTML representation of tabular data. You can also customize the font size of the table's content.
+## Arguments
+### Input
+* **Table** (InArgument<DataTable>): The DataTable to be converted into an HTML table. This is a required argument.
+* **FontSize** (InArgument<int>): The font size to be used in the HTML table. Default value is 10.
+### Common
+* **ContinueOnError** (InArgument<bool>): If set to **true**, the execution of the remaining activities will continue even if the current activity fails. The default value is **false**.
+### Output
+* **HTMLBody** (OutArgument<string>): The generated HTML table as a string.
+## Usage
+1. Add the **ConvertToHTMLBody** activity to your UiPath workflow.
+2. Bind the **Table** property to the DataTable you want to convert into an HTML table.
+3. Optionally, set the **FontSize** property to a desired value.
+4. Bind the **HTMLBody** property to a variable to store the generated HTML table.
+## Examples & Use Cases
+### Example 1: Convert a DataTable to an HTML Table
+1. Add the **ConvertToHTMLBody** activity to your workflow.
+2. Bind the **Table** property to the DataTable you want to convert, e.g., **data**.
+3. Bind the **HTMLBody** property to a variable, e.g., **htmlBody**.
+After executing the activity, the **htmlBody** variable will contain the generated HTML table.
+### Example 2: Convert a DataTable to an HTML Table with Custom Font Size
+1. Add the **ConvertToHTMLBody** activity to your workflow.
+2. Bind the **Table** property to the DataTable you want to convert, e.g., data.
+3. Set the **FontSize** property to a desired value, e.g., 14.
+4. Bind the **HTMLBody** property to a variable, e.g., **htmlBody**.
+After executing the activity, the **htmlBody** variable will contain the generated HTML table with the specified font size.
+### Use Case: Sending an Email with an HTML Table
+This activity can be helpful when you need to send an email that includes tabular data in the body. You can use the **ConvertToHTMLBody** activity to generate an HTML table from a DataTable and then use the resulting HTML table as the body of an email message using UiPath's **Send Outlook Mail Message** or **Send SMTP Mail Message** activities.
