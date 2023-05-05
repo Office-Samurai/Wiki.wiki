@@ -11,7 +11,9 @@
 2. Bind the **Config** property to an existing dictionary or create a new one.
 3. Use the enriched **Config** dictionary in subsequent activities in your workflow.
 
+
 ***
+
 
 # ConvertColumnIndex 
 ## Overview
@@ -48,6 +50,7 @@ This activity can be helpful when working with spreadsheet applications like Mic
 
 
 ***
+
 
 # ConvertToHTMLBody 
 ## Overview
@@ -110,3 +113,38 @@ This activity can be helpful when you need to send an email that includes tabula
 After executing the activity, the specified column will be copied from **oldData** to **newData**.
 ### Use Case: Combine Data from Multiple DataTables
 If you have multiple DataTables with related data and you want to combine specific columns from each DataTable into a single, consolidated DataTable, you can use the **CopyColumn** activity to copy the required columns from each source DataTable to the consolidated DataTable.
+
+
+***
+
+
+# EscapeMetacharacters 
+## Overview
+**EscapeMetacharacters** is a custom activity for UiPath that allows you to escape metacharacters in a given input text based on the specified escape mode. The available escape modes are REGEX, HTML, SQL, and POLISH_CHARACTERS. Based on the chosen escape mode, the activity replaces the metacharacters with their escaped versions.
+## Arguments
+### Input
+* **InputText** (InArgument<string>): The input text containing metacharacters to be escaped. This is a required argument.
+* **EscapeMode** (EscapeMetacharactersMethods.EscapeMode): The escape mode to be used for escaping metacharacters. Choose from REGEX, HTML, SQL, and POLISH_CHARACTERS. Default is REGEX.
+### Common
+* **ContinueOnError** (InArgument<bool>): If set to **true**, the execution of the remaining activities will continue even if the current activity fails. The default value is **false**.
+### Output
+* **OutputText** (OutArgument<string>): The input text with the metacharacters escaped according to the specified escape mode.
+## Usage
+1. Add the **EscapeMetacharacters** activity to your UiPath workflow.
+2. Bind the **InputText** property to the text containing metacharacters to be escaped.
+3. Set the **EscapeMode** property to the desired escape mode (REGEX, HTML, SQL, or POLISH_CHARACTERS).
+4. Bind the **OutputText** property to a variable that will store the escaped text.
+## Examples & Use Cases
+### Example: Escape HTML Metacharacters in a Text
+1. Add the **EscapeMetacharacters** activity to your workflow.
+2. Bind the **InputText** property to the text containing HTML metacharacters to be escaped, e.g., **<html>Some text "with" metacharacters</html>**.
+3. Set the **EscapeMode** property to **HTML**.
+4. Bind the **OutputText** property to a variable that will store the escaped text, e.g., **escapedHtmlText**.
+After executing the activity, the **escapedHtmlText** variable will contain the escaped text, e.g., **&lt;html&gt;Some text &quot;with&quot; metacharacters&lt;/html&gt;**.
+## Use Case: Sanitize User Input for SQL Queries
+If you have a user input that will be used in an SQL query, you can use the **EscapeMetacharacters** activity to escape any SQL metacharacters in the input to prevent SQL injection attacks.
+1. Add the **EscapeMetacharacters** activity to your workflow.
+2. Bind the **InputText** property to the user input text containing SQL metacharacters to be escaped, e.g., **userInput**.
+3. Set the EscapeMode property to **SQL**.
+4. Bind the **OutputText** property to a variable that will store the escaped text, e.g., **escapedSqlText**.
+After executing the activity, the **escapedSqlText** variable will contain the escaped text, which can then be safely used in SQL queries.
