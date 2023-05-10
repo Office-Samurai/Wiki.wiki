@@ -210,3 +210,48 @@ Suppose you have several workflows running in parallel, and you want to monitor 
 
 After executing the activities, log messages with the names of the workflow files, followed by " - START" and " - STOP", will be generated, indicating the start and end times of each workflow execution. You can use these log messages to monitor and analyze the execution of the workflows.
 
+
+***
+
+
+# ManageMachine 
+## Overview
+**ManageMachine** is a custom UiPath activity that allows you to manage the machine by performing different actions, such as restarting or shutting down. The activity provides an option to shut down the machine with custom parameters.
+## Arguments
+### Input
+* **ChooseAnOption** (Options): An enumeration of options for machine management. It includes the following values:
+1. **restart**: Restart the machine.
+2. **shutdown**: Shut down the machine.
+3. **shutdownWithParameters**: Shut down the machine with custom parameters.
+* **ShutdownParameters** (String): If **ChooseAnOption** is set to **shutdownWithParameters**, this argument should contain the parameters for the shutdown command.
+### Common
+* **ContinueOnError** (InArgument<bool>): If set to **true**, the execution of the remaining activities will continue even if the current activity fails. The default value is **false**.
+## Usage
+1. Add the **ManageMachine** activity to your UiPath workflow.
+2. Set the **ChooseAnOption** property to the desired action (e.g., **restart**, **shutdown**, or **shutdownWithParameters**).
+3. If **ChooseAnOption** is set to **shutdownWithParameters**, set the **ShutdownParameters** property with the desired parameters.
+4. Set the **ContinueOnError** property if needed.
+
+After executing the activity, the selected action will be performed on the machine.
+## Examples & Use Cases
+### Example: Restart the Machine
+1. Add the **ManageMachine** activity to your workflow.
+2. Set the **ChooseAnOption** property to restart.
+3. Run the workflow.
+
+After executing the activity, the machine will restart.
+### Example: Shut Down the Machine with Custom Parameters
+1. Add the **ManageMachine** activity to your workflow.
+2. Set the **ChooseAnOption** property to **shutdownWithParameters**.
+3. Set the **ShutdownParameters** property to the desired parameters, such as **-s -t 60**.
+4. Run the workflow.
+
+After executing the activity, the machine will shut down with the specified parameters.
+### Use Case: Perform Scheduled Machine Maintenance
+Suppose you want to perform scheduled maintenance on your machine. You can use the **ManageMachine** activity to restart or shut down the machine at a specific time.
+1. Add a **Delay** activity to your workflow, and set the **Duration** property to the desired time before the maintenance should start.
+2. Add the **ManageMachine** activity after the **Delay** activity.
+3. Set the **ChooseAnOption** property to the desired action, such as **restart** or **shutdown**.
+4. Run the workflow.
+
+The machine will perform the selected action after the specified delay, allowing you to perform scheduled maintenance.
