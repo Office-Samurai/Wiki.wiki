@@ -255,3 +255,45 @@ Suppose you want to perform scheduled maintenance on your machine. You can use t
 4. Run the workflow.
 
 The machine will perform the selected action after the specified delay, allowing you to perform scheduled maintenance.
+
+
+***
+
+
+# ManageOneDrive 
+## Overview
+**ManageOneDrive** is a custom UiPath activity that allows you to manage the OneDrive application by performing different actions, such as restarting the application. Currently, it only supports restarting the OneDrive application, but other options can be added as needed.
+## Arguments
+### Input
+* **ChooseAnOption** (OD_Options): An enumeration of options for OneDrive management. It includes the following values:
+1. **restart**: Restart the OneDrive application.
+2. **other**: Reserved for future use.
+**Retries** (InArgument<int>): The number of retries to check if the OneDrive process has closed after attempting to shut it down.
+### Common
+* **ContinueOnError** (InArgument<bool>): If set to **true**, the execution of the remaining activities will continue even if the current activity fails. The default value is **false**.
+* **TimeoutMS** (InArgument<int>): The timeout in milliseconds for the activity to complete. The default value is 60000 (1 minute).
+## Usage
+1. Add the **ManageOneDrive** activity to your UiPath workflow.
+2. Set the **ChooseAnOption** property to the desired action (e.g., **restart**).
+3. Set the **Retries** property to the desired number of retries for checking the OneDrive process closure.
+4. Set the **TimeoutMS** property if needed.
+5. Set the **ContinueOnError** property if needed.
+
+After executing the activity, the selected action will be performed on the OneDrive application.
+## Examples & Use Cases
+### Example: Restart OneDrive
+1. Add the **ManageOneDrive** activity to your workflow.
+2. Set the **ChooseAnOption** property to **restart**.
+3. Set the **Retries** property to a suitable value, such as **5**.
+4. Run the workflow.
+
+After executing the activity, the OneDrive application will restart.
+### Use Case: Perform OneDrive Troubleshooting
+Suppose you want to troubleshoot issues with the OneDrive application, such as synchronization problems. You can use the **ManageOneDrive** activity to restart the OneDrive application and potentially resolve these issues.
+1. Add the **ManageOneDrive** activity to your workflow.
+2. Set the **ChooseAnOption** property to restart.
+3. Set the **Retries** property to a suitable value, such as **5**.
+4. Add any other necessary activities for troubleshooting, such as logging or notifications.
+5. Run the workflow.
+
+The OneDrive application will restart, potentially resolving synchronization issues or other problems.
