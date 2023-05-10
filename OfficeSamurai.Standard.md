@@ -199,5 +199,6 @@ Suppose you have several workflows running in parallel, and you want to monitor 
 1. Add the **LogStart** activity to the beginning of each workflow.
 2. Add the **LogStop** activity to the end of each workflow.
 3. Run the workflows.
+
 After executing the activities, log messages with the names of the workflow files, followed by " - START" and " - STOP", will be generated, indicating the start and end times of each workflow execution. You can use these log messages to monitor and analyze the execution of the workflows.
 
