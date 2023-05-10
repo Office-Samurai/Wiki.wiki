@@ -148,3 +148,35 @@ If you have a user input that will be used in an SQL query, you can use the **Es
 3. Set the EscapeMode property to **SQL**.
 4. Bind the **OutputText** property to a variable that will store the escaped text, e.g., **escapedSqlText**.
 After executing the activity, the **escapedSqlText** variable will contain the escaped text, which can then be safely used in SQL queries.
+
+
+***
+
+
+# GetDriveFreeSpace 
+## Overview
+**GetDriveFreeSpace** is a custom activity for UiPath that retrieves the free space available in a specified drive in gigabytes (GB). The activity takes the drive name as input and returns the available free space.
+## Arguments
+### Input
+* **DriveName** (InArgument<string>): The name of the drive for which you want to get the free space. This is a required argument.
+### Common
+* **ContinueOnError** (InArgument<bool>): If set to **true**, the execution of the remaining activities will continue even if the current activity fails. The default value is **false**.
+### Output
+* **FreeSpace** (OutArgument<Double>): The free space available in the specified drive in gigabytes (GB).
+## Usage
+1. Add the **GetDriveFreeSpace** activity to your UiPath workflow.
+2. Bind the **DriveName** property to the name of the drive for which you want to get the free space, e.g., **"C:"**.
+3. Bind the **FreeSpace** property to a variable that will store the free space value, e.g., **driveFreeSpace**.
+After executing the activity, the **driveFreeSpace** variable will contain the available free space in gigabytes (GB) for the specified drive.
+## Examples & Use Cases
+### Example: Get Free Space of the C: Drive
+1. Add the **GetDriveFreeSpace** activity to your workflow.
+2. Set the **DriveName** property to **"C:"**.
+3. Bind the **FreeSpace** property to a variable that will store the free space value, e.g., **cDriveFreeSpace**
+After executing the activity, the **cDriveFreeSpace** variable will contain the available free space in gigabytes (GB) for the C: drive.
+### Use Case: Check Available Space Before Downloading a Large File
+Suppose you have a workflow that downloads large files to a specific drive. You can use the **GetDriveFreeSpace** activity to check if there is enough space available on the drive before initiating the download.
+1. Add the **GetDriveFreeSpace** activity to your workflow.
+2. Set the **DriveName** property to the drive you want to check, e.g., **"D:"**.
+3. Bind the **FreeSpace** property to a variable that will store the free space value, e.g., **dDriveFreeSpace**.
+4. Use an **If** activity to compare **dDriveFreeSpace** with the size of the file you want to download. If there is enough space available, proceed with the download. Otherwise, display a message or perform some other action to notify the user that there is not enough space.
