@@ -38,12 +38,14 @@
 2. Set the **optionList** property to "ToNumber".
 3. Set the **ColumnName** property to the column name you want to convert, e.g., "A".
 4. Bind the **ConvertedColumnIndex** property to a variable, e.g., **convertedColumnIndex**.
+
 After executing the activity, the **convertedColumnIndex** variable will have the value "1".
 ### Example 2: Convert a Column Number to a Name
 1. Add the **ConvertColumnIndex** activity to your workflow.
 2. Set the **optionList** property to "ToName".
 3. Set the **ColumnNumber** property to the column number you want to convert, e.g., 1.
 4. Bind the **ConvertedColumnIndex** property to a variable, e.g., **convertedColumnIndex**.
+
 After executing the activity, the **convertedColumnIndex** variable will have the value "A".
 ### Use Case: Manipulating Spreadsheet Column Indices
 This activity can be helpful when working with spreadsheet applications like Microsoft Excel or Google Sheets. You can use it to convert between column indices in various scenarios, such as selecting a range of cells, sorting columns, or manipulating data.
@@ -73,12 +75,14 @@ This activity can be helpful when working with spreadsheet applications like Mic
 1. Add the **ConvertToHTMLBody** activity to your workflow.
 2. Bind the **Table** property to the DataTable you want to convert, e.g., **data**.
 3. Bind the **HTMLBody** property to a variable, e.g., **htmlBody**.
+
 After executing the activity, the **htmlBody** variable will contain the generated HTML table.
 ### Example 2: Convert a DataTable to an HTML Table with Custom Font Size
 1. Add the **ConvertToHTMLBody** activity to your workflow.
 2. Bind the **Table** property to the DataTable you want to convert, e.g., data.
 3. Set the **FontSize** property to a desired value, e.g., 14.
 4. Bind the **HTMLBody** property to a variable, e.g., **htmlBody**.
+
 After executing the activity, the **htmlBody** variable will contain the generated HTML table with the specified font size.
 ### Use Case: Sending an Email with an HTML Table
 This activity can be helpful when you need to send an email that includes tabular data in the body. You can use the **ConvertToHTMLBody** activity to generate an HTML table from a DataTable and then use the resulting HTML table as the body of an email message using UiPath's **Send Outlook Mail Message** or **Send SMTP Mail Message** activities.
@@ -110,6 +114,7 @@ This activity can be helpful when you need to send an email that includes tabula
 2. Bind the **OldDataTable** property to the DataTable containing the column you want to copy, e.g., **oldData**.
 3. Bind the **NewDataTable** property to the DataTable to which you want to add the copied column, e.g., **newData**.
 4. Set the **ColumnName** property to the name of the column you want to copy, e.g., "ColumnNameToCopy".
+
 After executing the activity, the specified column will be copied from **oldData** to **newData**.
 ### Use Case: Combine Data from Multiple DataTables
 If you have multiple DataTables with related data and you want to combine specific columns from each DataTable into a single, consolidated DataTable, you can use the **CopyColumn** activity to copy the required columns from each source DataTable to the consolidated DataTable.
@@ -140,6 +145,7 @@ If you have multiple DataTables with related data and you want to combine specif
 2. Bind the **InputText** property to the text containing HTML metacharacters to be escaped, e.g., **<html>Some text "with" metacharacters</html>**.
 3. Set the **EscapeMode** property to **HTML**.
 4. Bind the **OutputText** property to a variable that will store the escaped text, e.g., **escapedHtmlText**.
+
 After executing the activity, the **escapedHtmlText** variable will contain the escaped text, e.g., **&lt;html&gt;Some text &quot;with&quot; metacharacters&lt;/html&gt;**.
 ## Use Case: Sanitize User Input for SQL Queries
 If you have a user input that will be used in an SQL query, you can use the **EscapeMetacharacters** activity to escape any SQL metacharacters in the input to prevent SQL injection attacks.
@@ -147,6 +153,7 @@ If you have a user input that will be used in an SQL query, you can use the **Es
 2. Bind the **InputText** property to the user input text containing SQL metacharacters to be escaped, e.g., **userInput**.
 3. Set the EscapeMode property to **SQL**.
 4. Bind the **OutputText** property to a variable that will store the escaped text, e.g., **escapedSqlText**.
+
 After executing the activity, the **escapedSqlText** variable will contain the escaped text, which can then be safely used in SQL queries.
 
 
@@ -167,6 +174,7 @@ After executing the activity, the **escapedSqlText** variable will contain the e
 1. Add the **GetDriveFreeSpace** activity to your UiPath workflow.
 2. Bind the **DriveName** property to the name of the drive for which you want to get the free space, e.g., **"C:"**.
 3. Bind the **FreeSpace** property to a variable that will store the free space value, e.g., **driveFreeSpace**.
+
 After executing the activity, the **driveFreeSpace** variable will contain the available free space in gigabytes (GB) for the specified drive.
 ## Examples & Use Cases
 ### Example: Get Free Space of the C: Drive
