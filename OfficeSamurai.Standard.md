@@ -180,3 +180,24 @@ Suppose you have a workflow that downloads large files to a specific drive. You 
 2. Set the **DriveName** property to the drive you want to check, e.g., **"D:"**.
 3. Bind the **FreeSpace** property to a variable that will store the free space value, e.g., **dDriveFreeSpace**.
 4. Use an **If** activity to compare **dDriveFreeSpace** with the size of the file you want to download. If there is enough space available, proceed with the download. Otherwise, display a message or perform some other action to notify the user that there is not enough space.
+
+
+
+***
+
+
+# LogStart and LogStop
+## Overview
+**LogStart** is a custom activity for UiPath that logs the start of the execution of a workflow. The activity logs a message with the name of the workflow file, followed by " - START", indicating the beginning of the workflow execution.
+**LogStop** is a custom activity for UiPath that logs the end of the execution of a workflow. The activity logs a message with the name of the workflow file, followed by " - STOP", indicating the end of the workflow execution.
+## Arguments
+### Common
+* **ContinueOnError** (InArgument<bool>): If set to **true**, the execution of the remaining activities will continue even if the current activity fails. The default value is **false**.
+## Examples & Use Cases
+### Use Case: Monitor the Execution of Multiple Workflows
+Suppose you have several workflows running in parallel, and you want to monitor the start and end times of each workflow execution. You can use the **LogStart** activity along with the **LogStop** activity to log messages indicating the start and end times of each workflow.
+1. Add the **LogStart** activity to the beginning of each workflow.
+2. Add the **LogStop** activity to the end of each workflow.
+3. Run the workflows.
+After executing the activities, log messages with the names of the workflow files, followed by " - START" and " - STOP", will be generated, indicating the start and end times of each workflow execution. You can use these log messages to monitor and analyze the execution of the workflows.
+
