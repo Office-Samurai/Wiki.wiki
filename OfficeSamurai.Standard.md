@@ -1,4 +1,4 @@
-# ConfigEnrichment
+# Config Enrichment
 ## Overview
 **ConfigEnrichment** is a custom activity for UiPath that enhances a configuration dictionary by replacing specific placeholders with their corresponding values, such as the username, user profile path, and machine name.
 ## Arguments
@@ -15,7 +15,7 @@
 ***
 
 
-# ConvertColumnIndex 
+# Convert Column Index 
 ## Overview
 **ConvertColumnIndex** is a custom activity for UiPath that converts a column index between its name (e.g., "A", "B", "C") and its number (e.g., 1, 2, 3) in a spreadsheet. You can choose between two options: "ToNumber" and "ToName".
 ## Arguments
@@ -54,7 +54,7 @@ This activity can be helpful when working with spreadsheet applications like Mic
 ***
 
 
-# ConvertToHTMLBody 
+# Convert To HTML Body 
 ## Overview
 **ConvertToHTMLBody** is a custom activity for UiPath that converts a DataTable into an HTML table. The generated HTML table can be used as a body in email messages or for other purposes that require an HTML representation of tabular data. You can also customize the font size of the table's content.
 ## Arguments
@@ -91,7 +91,7 @@ This activity can be helpful when you need to send an email that includes tabula
 ***
 
 
-# CopyColumn
+# Copy Column
 ## Overview
 **CopyColumn** is a custom activity for UiPath that allows you to copy a specific column from one DataTable (**OldDataTable**) to another DataTable (**NewDataTable**). You can also specify if you want to force a merge of the column even if the row count of the two DataTables is different by setting the **ForceMerge** property.
 ## Arguments
@@ -123,7 +123,7 @@ If you have multiple DataTables with related data and you want to combine specif
 ***
 
 
-# EscapeMetacharacters 
+# Escape Metacharacters 
 ## Overview
 **EscapeMetacharacters** is a custom activity for UiPath that allows you to escape metacharacters in a given input text based on the specified escape mode. The available escape modes are REGEX, HTML, SQL, and POLISH_CHARACTERS. Based on the chosen escape mode, the activity replaces the metacharacters with their escaped versions.
 ## Arguments
@@ -160,7 +160,7 @@ After executing the activity, the **escapedSqlText** variable will contain the e
 ***
 
 
-# GetDriveFreeSpace 
+# Get Drive Free Space 
 ## Overview
 **GetDriveFreeSpace** is a custom activity for UiPath that retrieves the free space available in a specified drive in gigabytes (GB). The activity takes the drive name as input and returns the available free space.
 ## Arguments
@@ -194,7 +194,7 @@ Suppose you have a workflow that downloads large files to a specific drive. You 
 ***
 
 
-# LogStart and LogStop
+# Log Start and Log Stop
 ## Overview
 **LogStart** is a custom activity for UiPath that logs the start of the execution of a workflow. The activity logs a message with the name of the workflow file, followed by " - START", indicating the beginning of the workflow execution.
 **LogStop** is a custom activity for UiPath that logs the end of the execution of a workflow. The activity logs a message with the name of the workflow file, followed by " - STOP", indicating the end of the workflow execution.
@@ -214,7 +214,7 @@ After executing the activities, log messages with the names of the workflow file
 ***
 
 
-# ManageMachine 
+# Manage Machine 
 ## Overview
 **ManageMachine** is a custom UiPath activity that allows you to manage the machine by performing different actions, such as restarting or shutting down. The activity provides an option to shut down the machine with custom parameters.
 ## Arguments
@@ -260,7 +260,7 @@ The machine will perform the selected action after the specified delay, allowing
 ***
 
 
-# ManageOneDrive 
+# Manage One Drive 
 ## Overview
 **ManageOneDrive** is a custom UiPath activity that allows you to manage the OneDrive application by performing different actions, such as restarting the application. Currently, it only supports restarting the OneDrive application, but other options can be added as needed.
 ## Arguments
