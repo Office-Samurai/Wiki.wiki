@@ -8,7 +8,7 @@
 * [Save As](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#saveas)
 * [Show All Data](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#showalldata)
 
-# AsynchronousExecuteMacro
+# Asynchronous Execute Macro
 ## Overview:
 The AsynchronousExecuteMacro activity allows you to execute an Excel macro asynchronously. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
 ## Properties:
@@ -36,7 +36,7 @@ The AsynchronousExecuteMacro activity executes the specified macro using the Exc
 ***
 
 
-# Autofilter
+# Auto Filter
 ## Overview:
 The Autofilter activity allows you to apply or remove an autofilter to a specified worksheet in an Excel workbook. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
 ## Properties:
@@ -68,7 +68,7 @@ Example:
 ***
 
 
-# CloseWorkbook
+# Close Workbook
 ## Overview:
 The CloseWorkbook activity allows you to close an Excel workbook. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
 ## Properties:
@@ -88,7 +88,7 @@ The CloseWorkbook activity closes the specified workbook. If there are no more w
 ***
 
 
-# FilterPivotTable
+# Filter Pivot Table
 ## Overview:
 The FilterPivotTable activity allows you to filter a specific field in a pivot table based on a specified value. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
 ## Properties:
@@ -125,7 +125,7 @@ The FilterPivotTable activity filters a specific field in a pivot table based on
 ***
 
 
-# FindCell
+# Find Cell
 ## Overview:
 The FindCell activity allows you to find a cell with a specific text value in a specified range of an Excel worksheet. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
 ## Properties:
@@ -155,7 +155,7 @@ The FindCell activity searches for a cell with a specific text value within the 
 ***
 
 
-# GetAllOpenedWorkbooks
+# Get All Opened Workbooks
 ## Overview:
 The GetAllOpenedWorkbooks activity allows you to retrieve a list of all opened workbooks in Excel. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
 ## Properties:
@@ -178,7 +178,7 @@ The GetAllOpenedWorkbooks activity retrieves a list of all opened workbooks in E
 ***
 
 
-# GetWorkbook
+# Get Workbook
 ## Overview:
 The GetWorkbook activity is used to open an Excel workbook based on the file path or workbook name. It is a subclass of the ContinuableAsyncCodeActivity class, which allows continuing the execution of remaining activities even if an error occurs in the current activity.
 ## Properties:
@@ -213,7 +213,7 @@ The GetWorkbook activity is used to open an Excel workbook. Based on the file pa
 ***
 
 
-# SaveAs 
+# Save As 
 ## Overview:
 The **SaveAs** activity is used to save an Excel workbook to a specified output path. This activity is part of the Excel activities package and can be used to interact with Excel files.
 ## Properties:
@@ -233,7 +233,7 @@ The **SaveAs** activity is used to save an Excel workbook to a specified output 
 ***
 
 
-# ShowAllData 
+# Show All Data 
 ## Overview:
 The **ShowAllData** activity is used to remove filters, unhide rows, and unhide columns in an Excel worksheet. This activity is part of the Excel activities package and can be used to manipulate data visibility in Excel files.
 ## Properties:
