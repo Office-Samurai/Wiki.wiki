@@ -182,8 +182,69 @@ The GetWorkbook activity is used to open an Excel workbook based on the file pat
 | VisibleMode| InArgument<bool>| Specifies whether the workbook will be visible after opening.|
 | RegexMatching| InArgument<bool>| Specifies whether the workbook name will be compared using a regular expression.|
 | IgnoreCase| InArgument<bool>| Specifies whether the workbook name comparison should be case-insensitive.|
+## Usage & Example:
+To use the GetWorkbook activity, follow these steps:
+
+1. Drag the activity to the workflow.
+2. Provide either the WorkbookPath or WorkbookName argument.
+3. Set any additional properties as per your requirements.
+4. Optional: Set the ActivateSheet property to specify the sheet to activate after retrieving the workbook.
+5. Optional: Set the VisibleMode property to control the visibility of the Excel application window.
+6. Optional: Set the RegexMatching and IgnoreCase properties to customize the workbook name matching behavior.
+## Exceptions:
+| Exception | Description |
+| --- | --- |
+| ArgumentException| Thrown when there is an issue with the input arguments or finding the workbook.|
+| Exception| Thrown when there is an unexpected error opening the workbook.|
 ## Remarks:
 The GetWorkbook activity is used to open an Excel workbook. Based on the file path or workbook name, the activity opens the workbook in the Excel application. If a sheet name is provided in the ActivateSheet property, the activity activates that sheet after opening the workbook. The VisibleMode property determines whether the workbook will be visible after opening. If the RegexMatching property is true, the workbook name will be compared using a regular expression. If the IgnoreCase property is true, the workbook name comparison will be case-insensitive.
 
 
 ***
+
+
+# SaveAs 
+## Overview:
+The **SaveAs** activity is used to save an Excel workbook to a specified output path. This activity is part of the Excel activities package and can be used to interact with Excel files.
+## Properties:
+| Property | Type | Description |
+| --- | --- | --- |
+| Workbook| Workbook| Specifies the input Workbook object to be saved.|
+| OutputPath| String| Specifies the path where the workbook should be saved.|
+| Format| excel.XlFileFormat| Specifies the file format in which the workbook should be saved.|
+| SetFormat| Boolean| Specifies whether to set the file format when saving the workbook. If set to true, the Format argument will be used; otherwise, the default file format will be used.|
+| ContinueOnError| InArgument<bool>| If set to true, the execution of the remaining activities will continue even if this activity fails.|
+## Exceptions:
+| Exception | Description |
+| --- | --- |
+| ArgumentNullException| Thrown when either the Workbook or OutputPath argument is null.|
+
+
+***
+
+
+# ShowAllData 
+## Overview:
+The **ShowAllData** activity is used to remove filters, unhide rows, and unhide columns in an Excel worksheet. This activity is part of the Excel activities package and can be used to manipulate data visibility in Excel files.
+## Properties:
+| Property | Type | Description |
+| --- | --- | --- |
+| SheetName| String| Specifies the name of the worksheet to perform the actions on. If left blank, the actions will be applied to the active worksheet.|
+| Workbook| Workbook| Specifies the input Workbook object that contains the worksheet.|
+| ContinueOnError| InArgument<bool>| If set to true, the execution of the remaining activities will continue even if this activity fails.|
+| RemoveFilters| Boolean| Specifies whether to remove filters from the worksheet|
+| UnhideRows| Boolean| Specifies whether to unhide all rows in the worksheet.|
+| UnhideColumns| Boolean| Specifies whether to unhide all columns in the worksheet.|
+| DoForEachSheets| Boolean| Specifies whether to apply the actions for each sheet in the workbook. If set to true, the SheetName argument will be ignored, and the actions will be applied to all sheets.|
+## Usage & Example:
+To use the ShowAllData activity, follow these steps:
+
+1. Drag the activity to the workflow.
+2. Provide the Workbook argument with the Workbook object that contains the worksheet.
+3. Optional: Set the SheetName property to specify the name of the worksheet to perform the actions on. If left blank, the actions will be applied to the active worksheet.
+4. Set the desired properties (RemoveFilters, UnhideRows, UnhideColumns, DoForEachSheets) based on the actions you want to perform.
+## Exceptions:
+| Exception | Description |
+| --- | --- |
+| ArgumentNullException| Thrown when the Workbook argument is null.|
+| ArgumentException| Thrown when the specified sheet name is not found in the workbook (if SheetName is provided).|
