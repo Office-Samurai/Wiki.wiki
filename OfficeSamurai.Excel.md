@@ -1,3 +1,13 @@
+* [Asynchronous Execute Macro](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#asynchronousexecutemacro)
+* [Auto Filter](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#autofilter)
+* [Close Workbook](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#closeworkbook)
+* [Filter Pivot Table](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#filterpivottable)
+* [Find Cell](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#findcell)
+* [Get All Opened Workbooks](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#getallopenedworkbooks)
+* [Get Workbook](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#getworkbook)
+* [Save As](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#saveas)
+* [Show All Data](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#showalldata)
+
 # AsynchronousExecuteMacro
 ## Overview:
 The AsynchronousExecuteMacro activity allows you to execute an Excel macro asynchronously. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
