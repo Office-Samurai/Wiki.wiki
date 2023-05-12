@@ -143,3 +143,26 @@ The FindCell activity searches for a cell with a specific text value within the 
 
 
 ***
+
+
+# GetAllOpenedWorkbooks
+## Overview:
+The GetAllOpenedWorkbooks activity allows you to retrieve a list of all opened workbooks in Excel. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
+## Properties:
+| Property | Type | Description |
+| --- | --- | --- |
+| ContinueOnError| InArgument<bool>| If set to true, continues executing the remaining activities even if the current activity has failed.|
+| ListOfWorkbooks| OutArgument<List<Microsoft.Office.Interop.Excel.Workbook>>| The list of opened workbooks in Excel.|
+## Usage & Example:
+The GetAllOpenedWorkbooks activity is used to retrieve a list of all opened workbooks in Excel.
+
+Example:
+
+> GetAllOpenedWorkbooks
+> - ContinueOnError: True
+> - ListOfWorkbooks: openedWorkbooksList
+## Remarks:
+The GetAllOpenedWorkbooks activity retrieves a list of all opened workbooks in Excel. It iterates over the Excel processes, identifies the main window handle, and retrieves the child window handle associated with the Excel application. Using the child window handle, it obtains the Excel application object and then retrieves the opened workbooks within that application. The list of opened workbooks is returned as an output.
+
+
+***
