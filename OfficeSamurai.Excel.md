@@ -1,12 +1,12 @@
-* [Asynchronous Execute Macro](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#asynchronousexecutemacro)
-* [Auto Filter](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#autofilter)
-* [Close Workbook](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#closeworkbook)
-* [Filter Pivot Table](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#filterpivottable)
-* [Find Cell](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#findcell)
-* [Get All Opened Workbooks](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#getallopenedworkbooks)
-* [Get Workbook](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#getworkbook)
-* [Save As](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#saveas)
-* [Show All Data](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#showalldata)
+* [Asynchronous Execute Macro](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#asynchronous-execute-macro)
+* [Auto Filter](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#auto-filter)
+* [Close Workbook](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#close-workbook)
+* [Filter Pivot Table](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#filter-pivot-table)
+* [Find Cell](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#find-cell)
+* [Get All Opened Workbooks](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#get-all-opened-workbooks)
+* [Get Workbook](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#get-workbook)
+* [Save As](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#save-as)
+* [Show All Data](https://github.com/Office-Samurai/Wiki/wiki/OfficeSamurai.Excel/#show-all-data)
 
 # Asynchronous Execute Macro
 ## Overview:
