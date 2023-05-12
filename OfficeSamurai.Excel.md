@@ -166,3 +166,24 @@ The GetAllOpenedWorkbooks activity retrieves a list of all opened workbooks in E
 
 
 ***
+
+
+# GetWorkbook
+## Overview:
+The GetWorkbook activity is used to open an Excel workbook based on the file path or workbook name. It is a subclass of the ContinuableAsyncCodeActivity class, which allows continuing the execution of remaining activities even if an error occurs in the current activity.
+## Properties:
+| Property | Type | Description |
+| --- | --- | --- |
+| ContinueOnError| InArgument<bool>| If set to true, continues executing the remaining activities even if an error occurs in the current activity.|
+| WorkbookPath| InArgument<string>| The path to the workbook file to be opened.|
+| WorkbookName| InArgument<string>| The name of the workbook to be opened.|
+| WorkbookObject| OutArgument<Microsoft.Office.Interop.Excel.Workbook>| The object representing the opened Excel workbook.|
+| ActivateSheet| InArgument<string>| The name of the sheet to be activated after opening the workbook.|
+| VisibleMode| InArgument<bool>| Specifies whether the workbook will be visible after opening.|
+| RegexMatching| InArgument<bool>| Specifies whether the workbook name will be compared using a regular expression.|
+| IgnoreCase| InArgument<bool>| Specifies whether the workbook name comparison should be case-insensitive.|
+## Remarks:
+The GetWorkbook activity is used to open an Excel workbook. Based on the file path or workbook name, the activity opens the workbook in the Excel application. If a sheet name is provided in the ActivateSheet property, the activity activates that sheet after opening the workbook. The VisibleMode property determines whether the workbook will be visible after opening. If the RegexMatching property is true, the workbook name will be compared using a regular expression. If the IgnoreCase property is true, the workbook name comparison will be case-insensitive.
+
+
+***
