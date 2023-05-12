@@ -73,3 +73,40 @@ The CloseWorkbook activity allows you to close an Excel workbook. It is a subcla
 | Exception| Thrown when the Excel application cannot be obtained from the workbook's parent or an error occurs during the workbook closing operation.|
 ## Remarks:
 The CloseWorkbook activity closes the specified workbook. If there are no more workbooks open in the Excel application, the activity also quits the application. If only one workbook is open, the activity closes the workbook and quits the application. If multiple workbooks are open, the activity simply closes the specified workbook.
+
+
+***
+
+
+# FilterPivotTable
+## Overview:
+The FilterPivotTable activity allows you to filter a specific field in a pivot table based on a specified value. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
+## Properties:
+| Property | Type | Description |
+| --- | --- | --- |
+| optionList| Enum (OptionList)| The way in which the column will be filtered.|
+| ContinueOnError| InArgument<bool>| If set to true, continues executing the remaining activities even if the current activity has failed.|
+| FilePath| InArgument<string>| The path to the Excel workbook file.|
+| SheetName| InArgument<string>| The name of the worksheet containing the pivot table.|
+| PivotTableName| InArgument<string>| The name of the pivot table to be filtered.|
+| FilterFieldName| InArgument<string>| The name of the field in the pivot table to be filtered.|
+| Value| InArgument<string>| The value to be used for filtering the pivot table.|
+## Usage & Example:
+The FilterPivotTable activity is used to filter a specific field in a pivot table based on a specified value.
+
+Example:
+
+> FilterPivotTable
+> - optionList: Equals
+> - ContinueOnError: True
+> - FilePath: "C:\Path\to\Workbook.xlsx"
+> - SheetName: "Sheet1"
+> - PivotTableName: "PivotTable1"
+> - FilterFieldName: "Category"
+> - Value: "Electronics"
+## Exceptions:
+| Exception | Description |
+| --- | --- |
+| System.Runtime.InteropServices.COMException| Thrown when there is an error setting the Visible property of the PivotItem class during filtering.|
+## Remarks:
+The FilterPivotTable activity filters a specific field in a pivot table based on the selected filtering option (e.g., Equals, Contains, StartsWith, EndsWith) and the specified value. It opens the Excel workbook, retrieves the desired worksheet and pivot table, and filters the specified field based on the selected option and value. If an exception occurs during the filtering process, the activity will catch it and, depending on the ContinueOnError property value, either continue executing the workflow or propagate the exception.
