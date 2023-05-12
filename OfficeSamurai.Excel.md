@@ -110,3 +110,36 @@ Example:
 | System.Runtime.InteropServices.COMException| Thrown when there is an error setting the Visible property of the PivotItem class during filtering.|
 ## Remarks:
 The FilterPivotTable activity filters a specific field in a pivot table based on the selected filtering option (e.g., Equals, Contains, StartsWith, EndsWith) and the specified value. It opens the Excel workbook, retrieves the desired worksheet and pivot table, and filters the specified field based on the selected option and value. If an exception occurs during the filtering process, the activity will catch it and, depending on the ContinueOnError property value, either continue executing the workflow or propagate the exception.
+
+
+***
+
+
+# FindCell
+## Overview:
+The FindCell activity allows you to find a cell with a specific text value in a specified range of an Excel worksheet. It is a subclass of the ContinuableAsyncCodeActivity class, which enables you to continue executing the remaining activities even if the current activity fails.
+## Properties:
+| Property | Type | Description |
+| --- | --- | --- |
+| ContinueOnError| InArgument<bool>| If set to true, continues executing the remaining activities even if the current activity has failed.|
+| Workbook| InArgument<excel.Workbook>| The Excel workbook object in which to search for the cell.|
+| TextToFind| InArgument<string>| The text value to search for in the Excel worksheet.|
+| SheetName| InArgument<string>| The name of the worksheet in which to search for the cell. If not specified, the search will be performed in the active sheet of the workbook.|
+| Range| InArgument<excel.Range>| The range of cells in which to search for the cell.|
+| CellRange| OutArgument<excel.Range>| The range of the found cell.|
+| CellAddress| OutArgument<string>| The address of the found cell.|
+| Xposition| OutArgument<int>| The X-position (left position) of the found cell.|
+| Yposition| OutArgument<int>| The Y-position (top position) of the found cell.|
+| ColumnIndex| OutArgument<int>| The column index of the found cell.|
+| RowIndex| OutArgument<int>| The row index of the found cell.|
+## Exceptions:
+| Exception | Description |
+| --- | --- |
+| ArgumentNullException| Thrown when the Workbook or TextToFind argument is null.|
+| System.ArgumentException| Thrown when the specified sheet name cannot be found in the workbook.|
+| Exception| Thrown when there is an error finding the text in the worksheet.|
+## Remarks:
+The FindCell activity searches for a cell with a specific text value within the specified range of an Excel worksheet. If a cell is found, the activity retrieves information about the cell, such as the cell range, address, position, column index, and row index. The search is case-sensitive. If the cell is not found, the output properties will have default values or be null.
+
+
+***
