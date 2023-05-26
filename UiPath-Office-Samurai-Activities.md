@@ -5,6 +5,7 @@
 * [Excel - Show All Data (VBA)](https://github.com/Office-Samurai/Wiki/wiki/Excel-Show-All-Data (VBA))
 * [Generate Random String](https://github.com/Office-Samurai/Wiki/wiki/Generate-Random-String)
 * [Get Drive Free Space (PS)](https://github.com/Office-Samurai/Wiki/wiki/Get-Drive-Free-Space-(PS))
+* [Get Drive Free Space](https://github.com/Office-Samurai/Wiki/wiki/Get-Drive-Free-Space)
 * [Machine Restart (PS)](https://github.com/Office-Samurai/Wiki/wiki/Machine-Restart-(PS))
 * [Queue Get Max Retry Number](https://github.com/Office-Samurai/Wiki/wiki/Queue-Get-Max-Retry-Number)
 * [Restart OneDrive](https://github.com/Office-Samurai/Wiki/wiki/Restart-OneDrive)
