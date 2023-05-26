@@ -1,4 +1,4 @@
-* [Close and Kill](https://github.com/Office-Samurai/Wiki/wiki/Close-and-Kill)
+* [Close and Kill](https://github.com/Office-Samurai/Wiki/wiki/UiPath-Office-Samurai-Activities#Close-and-Kill)
 * [Business Day Calculator](https://github.com/Office-Samurai/Wiki/wiki/Business-Day-Calculator)
 * [Clean Old Files](https://github.com/Office-Samurai/Wiki/wiki/Clean-Old-Files)
 * [Config Enrichment](https://github.com/Office-Samurai/Wiki/wiki/Config-Enrichment)
@@ -20,5 +20,4 @@
 # Get Drive Free Space (PS)
 # Machine Restart (PS)
 # Queue Get Max Retry Number
-
 # Restart OneDrive
