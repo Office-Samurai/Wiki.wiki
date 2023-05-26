@@ -14,7 +14,7 @@
 
 # Business Day Calculator
 ## Overview
-The **BusinessDayCalculator** activity is a custom activity used to calculate future or previous working days based on the number of business days provided by the user. This documentation will guide you on how to use this activity effectively.
+The **BusinessDayCalculator** activity is a custom activity used to calculate future or previous working days based on the number of business days provided by the user.
 
 ## Arguments
 | Argument | Type | Description |
