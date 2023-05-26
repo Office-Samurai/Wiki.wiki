@@ -29,11 +29,11 @@ The **BusinessDayCalculator** activity is a custom activity used to calculate fu
 ## Usage
 1. Drag and drop the **BusinessDayCalculator** activity from the activities panel into your workflow.
 2. Set the input properties as per your requirements:
-* **in_TotalDays**: Specify the number of business days before or after the current date you want to calculate. If not provided, the output will be the previous business day.
-* **in_SecondDayOfWeekend**: (Optional) Set the second day of the weekend. Default value is Sunday.
-* **in_FirstDayOfWeekend**: (Optional) Set the first day of the weekend. Default value is Saturday.
-* **in_HolidayList**: (Optional) Provide a list of holidays (non-working days).
-* **in_StartingDate**: (Optional) Set the starting date. Default value is the current day.
+   * **in_TotalDays**: Specify the number of business days before or after the current date you want to calculate. If not provided, the output will be the previous business day.
+   * **in_SecondDayOfWeekend**: (Optional) Set the second day of the weekend. Default value is Sunday.
+   * **in_FirstDayOfWeekend**: (Optional) Set the first day of the weekend. Default value is Saturday.
+   * **in_HolidayList**: (Optional) Provide a list of holidays (non-working days).
+   * **in_StartingDate**: (Optional) Set the starting date. Default value is the current day.
 3. The resulting business day will be available in the **out_WorkDay** property.
 
 # Clean Old Files
