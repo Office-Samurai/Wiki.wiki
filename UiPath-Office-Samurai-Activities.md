@@ -127,11 +127,101 @@ The **Excel - Show All Data (VBA)** activity is used to show all data in an Exce
 | boolUnhideColumns | Boolean | In | A boolean value indicating whether to unhide columns in the worksheet. |
 | wkbWorkbook | WorkbookApplication | In | A boolean value indicating whether to unhide columns in the worksheet. |
 
+## Usage
+1. Drag and drop the **Excel - Show All Data (VBA)** activity onto your workflow canvas.
+2. Configure the activity arguments as needed:
+3. Specify the sheet name in the **strSheetName** argument if you want to work on a specific sheet. Leave it blank for the current sheet.
+   * Set the **boolRemoveFilters** argument to True if you want to remove filters in the worksheet.
+   * Set the **boolUnhideRows** argument to True if you want to unhide rows in the worksheet.
+   * Set the **boolUnhideColumns** argument to True if you want to unhide columns in the worksheet.
+4. Connect the **wkbWorkbook** argument to the Excel workbook you want to perform the operation on.
+
+**Note**: Make sure you have the necessary permissions and access rights to perform operations on the Excel workbook.
+
+## Use cases
+* **Data Analysis**: When performing data analysis in Excel, it is often necessary to remove filters and make all data visible for accurate analysis. The activity simplifies this process by automatically executing the VBA code to show all data.
+* **Data Export**: If you need to export data from an Excel workbook to another system or format, it is crucial to ensure that all data is visible and included in the export. The activity helps in unhiding rows and columns to ensure the complete data set is exported.
+* **Report Generation**: When generating reports from Excel workbooks, it is important to ensure that all data is visible and displayed in the reports. The activity simplifies this by removing filters and unhiding rows and columns, providing a comprehensive view of the data for report generation.
+* **Data Cleanup**: If you receive Excel files with hidden rows or columns, the activity can be used to quickly unhide them and ensure that all data is visible. This is particularly helpful when performing data cleanup or data manipulation tasks.
+* **Automated Workflows**: The activity can be incorporated into automated workflows where data manipulation or analysis tasks are performed in Excel. By using the **Excel - Show All Data (VBA)** activity, you can ensure that
+
+## Example
+1. Drag and drop the **Excel - Show All Data (VBA)** activity onto the workflow canvas.
+2. Configure the activity arguments as follows:
+   * Set the **boolRemoveFilters** argument to **True** to remove filters in the worksheet.
+   * Set the **boolUnhideRows** argument to **True** to unhide rows in the worksheet.
+   * Set the **boolUnhideColumns** argument to **True** to unhide columns in the worksheet.
+4. Connect the **wkbWorkbook** argument to the desired Excel workbook.
+
+Please note that the **Excel - Show All Data (VBA)** activity requires an active Excel application and a workbook to perform the operations on.
 
 # Generate Random String
+## Overview
+The **Generate Random String** activity generates a random string of a given length. You can define the frequency of small letters, capital letters, special characters, and digits in the generated string. This activity is commonly used in scenarios that require generating random passwords, security tokens, or unique identifiers.
+
+## Arguments
+| Argument | Type | Direction | Description |
+|---|---|---|---|
+| strRandomString | String | Out | The output variable that will store the generated random string. |
+| intStringLength | Int32 | In | The length of the string to be generated. |
+| intSmallLetters | Int32 | In | The frequency of small letters in the generated string. 0 - none, 1 - at least one, 2 or more - include in abundance. |
+| intCapitalLetters | Int32 | In | The frequency of capital letters in the generated string. 0 - none, 1 - at least one, 2 or more - include in abundance. |
+| intSpecialChars | Int32 | In | The frequency of special characters in the generated string. 0 - none, 1 - at least one, 2 or more - include in abundance. |
+| intDigits | Int32 | In | The frequency of digits in the generated string. 0 - none, 1 - at least one, 2 or more - include in abundance. |
+
+## Usage
+1. Drag and drop the **Generate Random String** activity onto your workflow canvas.
+2. Configure the activity arguments as needed:
+   * Set the **intStringLength** argument to the desired length of the generated string.
+   * Set the **intSmallLetters**, **intCapitalLetters**, **intSpecialChars**, and **intDigits** arguments to define the frequency of each character type in the generated string.
+
+## Use cases
+* **Password Generation**: When creating user accounts or generating temporary passwords, you can use this activity to generate strong and random passwords with specific character requirements.
+* **Security Token Generation**: For authentication or authorization purposes, security tokens may need to be generated. This activity allows you to generate random tokens with different character types.
+* **Unique Identifier Generation**: When generating unique identifiers or reference codes, this activity can be used to create random strings that are highly unlikely to collide.
+* **Test Data Generation**: In testing scenarios, you may need to generate random data for input fields. This activity enables you to generate random strings for testing various scenarios.
+
+## Example
+1. Drag and drop the **Generate Random String** activity onto the workflow canvas.
+2. Configure the activity arguments as follows:
+   * Set the **intStringLength** argument to 10 to generate a password with a length of 10 characters.
+   * Set the **intSmallLetters**, **intCapitalLetters**, **intSpecialChars**, and **intDigits** arguments to 2, 2, 1, and 1 respectively to include at least 2 small letters, 2 capital letters, 1 special character, and 1 digit in the generated password.
+
 # Get Drive Free Space
+## Overview
+The **Get Drive Free Space** activity retrieves the amount of free space on a specified drive. By providing the drive name, you can obtain the amount of free space in gigabytes (GB). This activity is useful when you need to monitor disk space usage or perform actions based on the available storage capacity.
+
+## Arguments
+| Argument | Type | Direction | Description |
+|---|---|---|---|
+| strDriveName | String | In | The drive for which the amount of free space should be checked. The default value is "C". |
+| dblDriveFreeSpace | Double | Out | The amount of free space on the drive, represented in gigabytes (GB). |
+
+## Usage
+1. Drag and drop the **Get Drive Free Space** activity onto your workflow canvas.
+2. Configure the activity arguments as needed:
+   * Set the **strDriveName** argument to the desired drive letter or path. The default value is "C".
+
+## Use cases
+* **Disk Space Monitoring**: Use the activity to regularly check the free space on critical drives and trigger alerts or actions if the available space falls below a certain threshold.
+* **Capacity Planning**: Obtain the free space information to plan storage requirements and make decisions regarding data storage and disk allocation.
+* **Automated Cleanup**: Use the free space information to determine if a drive has sufficient space before performing data cleanup or file deletion operations.
+
 # Get Drive Free Space (PS)
+
 # Machine Restart (PS)
+## Overview
+The **Machine Restart (PS)** activity enables you to restart a machine using a PowerShell command. This activity executes the Restart-Computer cmdlet, initiating a system restart. It is particularly useful when you need to automate machine restarts as part of your workflow.
+
+## Use cases
+* **Scheduled Restart**: Use this activity in a scheduled workflow to automatically restart machines during specific maintenance windows or off-peak hours.
+* **Automated System Updates**: Combine this activity with other activities to automate the process of installing software updates that require a system restart.
+* **Troubleshooting and Recovery**: Include this activity as part of a recovery workflow to automatically restart machines in case of critical failures or errors.
+
+## Example
+1. Drag and drop the **Machine Restart (PS)** activity onto your workflow canvas.
+
+**Note**: Ensure that you have the necessary permissions and authorization to execute the **Restart-Computer** cmdlet on the target machine.
 
 # Queue Get Max Retry Number
 ## Overview
