@@ -218,19 +218,23 @@ The **Get Drive Free Space (PS)** activity retrieves the amount of free space on
 | dblDriveFreeSpace  | Double | Out | Stores the free space value in gigabytes (GB). |
 
 ## Usage
-1. Drag and drop the "Get Drive Free Space (PS)" activity into your workflow.
-2. Configure the input argument "strDriveName" with the name of the drive you want to check the available space for. The default drive is "C".
-3. The activity will execute a PowerShell command to retrieve information about the available space for the specified drive.
-4. The value of the available space will be calculated in gigabytes and stored in the output argument "dblDriveFreeSpace".
+1. Drag and drop the **Get Drive Free Space (PS)** activity onto your workflow canvas.
+2. Connect the **strDriveName** argument to the desired drive name you want to check (optional, defaults to "C").
+3. Create a variable to store the output value of **dblDriveFreeSpace**.
 
 **Note**:
 * This activity relies on PowerShell commands to obtain the free space information. Ensure that PowerShell is installed and accessible on the system where the workflow is executed.
 * The activity requires the necessary permissions to access the drive and retrieve its free space information.
 
 ## Use cases
-* **Disk Space Monitoring**: Monitoring the available disk space on critical drives.
-* **Capacity Planning**: Performing capacity planning by gathering information about available disk space on multiple drives.
-* **Disk Space Reporting**: Generating periodic reports about the available disk space on different drives.
+* **Monitoring Disk Space**: Use this activity to periodically check the free space on a specific drive and trigger actions based on the available space.
+
+## Example
+1. Drag and drop the **Get Drive Free Space (PS)** activity onto the workflow canvas.
+2. Connect the **strDriveName** argument to the desired drive name variable (optional).
+3. Create a variable to store the output value of **dblDriveFreeSpace**.
+
+**Note**: Ensure that the necessary PowerShell modules are installed on the machine running the workflow for this activity to function properly.
 
 # Machine Restart (PS)
 ## Overview
