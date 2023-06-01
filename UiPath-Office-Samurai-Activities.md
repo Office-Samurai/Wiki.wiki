@@ -249,5 +249,26 @@ Here's an example of how you can use the **GetQueueMaxRetryNumber** activity in 
 2. Set the **OrchestratorQueueName** property to the name of the queue you want to retrieve the maximum retry number for.
 3. Use the **MaxRetryNumber** property in subsequent activities to control the flow of your automation based on the maximum number of retries allowed for the queue.
 
-
 # Restart OneDrive
+## Overview
+The **Restart_OneDrive** activity is designed to restart the OneDrive application. It checks if the OneDrive process is running, closes it gracefully if it is, and then restarts the application.
+
+## Arguments
+| Argument | Type |  Direction | Description |
+|---|---|---|---|
+| strOneDriveFilePath | String | In | Relative path to the OneDrive.exe file. |
+
+## Usage
+1. Drag and drop the **Restart_OneDrive** activity onto your workflow canvas.
+2. Connect the **strOneDriveFilePath** argument to a string variable that holds the relative path to the OneDrive.exe file.
+
+**Note**: Make sure you have the necessary permissions and access rights to perform operations on the OneDrive application.
+
+## Use cases
+* Restarting OneDrive after making changes to the configuration.
+* Restarting OneDrive to resolve issues or errors.
+* Automating the periodic restart of OneDrive for maintenance purposes.
+
+## Example
+1. Drag and drop the **Restart_OneDrive** activity onto your workflow canvas.
+2. Set **strOneDriveFilePath** to "C:\Program Files\OneDrive\OneDrive.exe"
