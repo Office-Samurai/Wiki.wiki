@@ -130,11 +130,11 @@ The **Excel - Show All Data (VBA)** activity is used to show all data in an Exce
 ## Usage
 1. Drag and drop the **Excel - Show All Data (VBA)** activity onto your workflow canvas.
 2. Configure the activity arguments as needed:
-3. Specify the sheet name in the **strSheetName** argument if you want to work on a specific sheet. Leave it blank for the current sheet.
+   * Specify the sheet name in the **strSheetName** argument if you want to work on a specific sheet. Leave it blank for the current sheet.
    * Set the **boolRemoveFilters** argument to True if you want to remove filters in the worksheet.
    * Set the **boolUnhideRows** argument to True if you want to unhide rows in the worksheet.
    * Set the **boolUnhideColumns** argument to True if you want to unhide columns in the worksheet.
-4. Connect the **wkbWorkbook** argument to the Excel workbook you want to perform the operation on.
+3. Connect the **wkbWorkbook** argument to the Excel workbook you want to perform the operation on.
 
 **Note**: Make sure you have the necessary permissions and access rights to perform operations on the Excel workbook.
 
