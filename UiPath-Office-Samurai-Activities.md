@@ -208,6 +208,29 @@ The **Get Drive Free Space** activity retrieves the amount of free space on a sp
 * **Automated Cleanup**: Use the free space information to determine if a drive has sufficient space before performing data cleanup or file deletion operations.
 
 # Get Drive Free Space (PS)
+## Overview
+The **Get Drive Free Space (PS)** activity retrieves the amount of free space on a specified drive using PowerShell commands.
+
+## Arguments
+| Argument | Type | Direction | Description |
+|---|---|---|---|
+| strDriveName  | String | In | Specifies the drive for which you want to check the free space. The default drive is "C". |
+| dblDriveFreeSpace  | Double | Out | Stores the free space value in gigabytes (GB). |
+
+## Usage
+1. Drag and drop the "Get Drive Free Space (PS)" activity into your workflow.
+2. Configure the input argument "strDriveName" with the name of the drive you want to check the available space for. The default drive is "C".
+3. The activity will execute a PowerShell command to retrieve information about the available space for the specified drive.
+4. The value of the available space will be calculated in gigabytes and stored in the output argument "dblDriveFreeSpace".
+
+**Note**:
+* This activity relies on PowerShell commands to obtain the free space information. Ensure that PowerShell is installed and accessible on the system where the workflow is executed.
+* The activity requires the necessary permissions to access the drive and retrieve its free space information.
+
+## Use cases
+* **Disk Space Monitoring**: Monitoring the available disk space on critical drives.
+* **Capacity Planning**: Performing capacity planning by gathering information about available disk space on multiple drives.
+* **Disk Space Reporting**: Generating periodic reports about the available disk space on different drives.
 
 # Machine Restart (PS)
 ## Overview
@@ -253,22 +276,15 @@ Here's an example of how you can use the **GetQueueMaxRetryNumber** activity in 
 ## Overview
 The **Restart_OneDrive** activity is designed to restart the OneDrive application. It checks if the OneDrive process is running, closes it gracefully if it is, and then restarts the application.
 
-## Arguments
-| Argument | Type |  Direction | Description |
-|---|---|---|---|
-| strOneDriveFilePath | String | In | Relative path to the OneDrive.exe file. |
-
 ## Usage
 1. Drag and drop the **Restart_OneDrive** activity onto your workflow canvas.
-2. Connect the **strOneDriveFilePath** argument to a string variable that holds the relative path to the OneDrive.exe file.
 
-**Note**: Make sure you have the necessary permissions and access rights to perform operations on the OneDrive application.
+**Note**: 
+* Make sure you have the necessary permissions and access rights to perform operations on the OneDrive application.
+* The activity relies on PowerShell commands to interact with the OneDrive process. Make sure that PowerShell is installed and accessible on the system where the workflow is executed.
 
 ## Use cases
 * Restarting OneDrive after making changes to the configuration.
 * Restarting OneDrive to resolve issues or errors.
 * Automating the periodic restart of OneDrive for maintenance purposes.
-
-## Example
-1. Drag and drop the **Restart_OneDrive** activity onto your workflow canvas.
-2. Set **strOneDriveFilePath** to "C:\Program Files\OneDrive\OneDrive.exe"
+* Ensuring the OneDrive process is closed before performing actions that require its absence.
