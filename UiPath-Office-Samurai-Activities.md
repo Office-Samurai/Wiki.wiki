@@ -37,7 +37,7 @@ The **BusinessDayCalculator** activity is a custom activity used to calculate fu
 | in_TotalDays | Int32 | In | (Optional) The number of business days before or after the current date to calculate. Default value results in the previous business day. |
 | in_SecondDayOfWeekend | DayOfWeek | In | (Optional) The second day of the weekend. Default value is Sunday. |
 | in_FirstDayOfWeekend | DayOfWeek | In | (Optional) The first day of the weekend. Default value is Saturday. |
-| in_HolidayList | List(DateTime) | In | (Optional) A list of holidays (non-working days). |
+| in_HolidayList | List(Of DateTime) | In | (Optional) A list of holidays (non-working days). |
 | in_StartingDate | DateTime | In | (Optional) The starting date. Default value is the current day. |
 | out_WorkDay | DateTime | Out | The resulting business day calculated by the workflow. |
 
